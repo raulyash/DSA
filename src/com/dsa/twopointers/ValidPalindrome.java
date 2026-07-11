@@ -25,7 +25,7 @@ public class ValidPalindrome {
         return output;
     }
     public static void main(String[] args) {
-        String s = "aba";
+        String s = "A man, a plan, a canal: Panama";
         System.out.println(validPalindrome(s));
     }
     

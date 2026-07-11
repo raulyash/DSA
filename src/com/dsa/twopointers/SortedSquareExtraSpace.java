@@ -34,7 +34,7 @@ public class SortedSquareExtraSpace {
 
     public static void main(String[] args) {
 
-        int[] arr = {-7, -2, 1, 6, 8};
+        int[] arr = {-7,-3,2,3,11};
         System.out.println(Arrays.toString(sortedSquare(arr)));
     }
 }
